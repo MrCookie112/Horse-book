@@ -1,0 +1,31 @@
+{
+	"schemaVersion": 1,
+	"id": "horse-book",
+	"version": "${version}",
+	"name": "Horse Book",
+	"description": "A notebook for your horses and other mounts: coat names, a 35-coat collection, stats and rankings, search, archives, a breeding simulator and a locator. 100% client-side, works on vanilla servers.",
+	"authors": [
+		"Mr_Cookie_112"
+	],
+	"contact": {},
+	"license": "All-Rights-Reserved",
+	"icon": "assets/horse-book/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.horsebook.HorseBookClient"
+		],
+		"modmenu": [
+			"com.horsebook.ModMenuIntegration"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"modmenu": "*"
+	}
+}
