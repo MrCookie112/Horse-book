@@ -6,7 +6,7 @@ It's a book you open in game, made for players who like collecting horses and br
 
 I love collecting horse coats, but it was always a bit of a pain to remember which horses I already had, and which ones would give me the best results for the foal I wanted. So I made this book.
 
-Available in English, French, Spanish, German and Chinese.
+**Available in English, French, Spanish, German and Chinese.**
 
 ![The book open on the cover](https://github.com/user-attachments/assets/6f5fc915-83a0-4a79-8940-968797dd52a5)
 
